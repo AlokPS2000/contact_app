@@ -46,7 +46,7 @@ This app follows an **offline-first approach** for better performance and reliab
 
 ## 🛠 Tech Stack
 
-- Flutter & Dart
+- Flutter(3.38.1) & Dart
 - Provider (State Management)
 - Firebase (Cloud Database & Sync)
 - Sqflite (Local Database)
