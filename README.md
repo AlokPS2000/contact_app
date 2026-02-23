@@ -57,7 +57,6 @@ This app follows an **offline-first approach** for better performance and reliab
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/your-username/flutter-contacts-app.git
-cd flutter-contacts-app
+git clone https://github.com/AlokPS2000/contact_app.git
 flutter pub get
 flutter run
